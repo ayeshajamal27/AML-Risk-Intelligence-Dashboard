@@ -27,7 +27,23 @@ This project addresses the following research problems:
 ## Dashboard Features 
 
 ## Tools & Technologies
-## Repository Contents
+ 
+ * Microsoft Power BI
+* Power Query (for data preparation, if used in the project)
+* DAX (for measures and KPI calculations, if used in the project)
+* GitHub for version control and project sharing
+* 
+## Repository Structure
+
+```text
+project/
+├── notebooks/
+│   ├── centrality_analysis.ipynb          # Directed transaction graph construction and centrality measures
+│   ├── resilience_analysis.ipynb          # Random and targeted node removal, LCC and fragmentation     
+├── utils/
+│   ├── environment.yml                    # libraries required
+│   └── License                             
+├── plots/                                 # Output figures 
 PhonePe-Analysis/
 │
 ├── Phonepe_Analysis.pbip
