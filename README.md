@@ -71,7 +71,7 @@ project/
 │   ├── 01-Overview.png                    
 │   └── 02-Payment-Typology.png 
     └── 03-Cross-Border.png
-    └── 04-Account-level Analysis.png
+    └── 04-Account-level.png
 │
 ├── data/
 │   └── README.md 
