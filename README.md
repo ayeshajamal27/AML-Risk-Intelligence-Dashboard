@@ -34,6 +34,12 @@ The dashboard incorporates a set of Key Performance Indicators (KPIs) to provide
 
 4. Account-Level Risk KPIs
 
+## Dashboard Overview
+![](screenshots/01-Overview.PNG)
+![](screenshots/02-Payment-Typology.PNG)
+![](screenshots/03-Cross-Border.PNG)
+![](screenshots/04-Account-level.PNG)
+
 ## Dashboard Features 
 
 The Power BI dashboard is organised into dedicated analytical sections, allowing users to explore money laundering activity from different perspectives.
@@ -77,7 +83,7 @@ project/
 └── LICENSE            
 ```
 
-**Data Availability**
+## Data Availability
 
 The dataset used in this research is publicly available and can be accessed from its original source.
 
