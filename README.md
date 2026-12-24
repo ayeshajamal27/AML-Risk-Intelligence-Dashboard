@@ -65,30 +65,17 @@ Provides an account-centric perspective by examining transaction behaviour, frau
 
 ```text
 project/
-├── dashboard/
-│   ├── .pbib                     
+├── dashboard/                    
 ├── screensots/
 │   ├── 01-Overview.png                    
 │   └── 02-Payment-Typology.png 
     └── 03-Cross-Border.png
     └── 04-Account-level.png
 │
-├── data/
-│   └── README.md 
-├── LICENSE
+├── README.md 
 │
-└── README.md             
+└── LICENSE            
 ```
-
-## How to view the Dashboard
-
-1. Download or clone this repository.
-2. Extract the downloaded ZIP file, if applicable.
-3. Locate the .pbip project file.
-4. Open the .pbip file using Microsoft Power BI Desktop.
-5. If prompted, configure the data source or update the file paths.
-6. Refresh the data if the source files are available.
-7. Explore the dashboard using the interactive filters.
 
 **Data Availability**
 
